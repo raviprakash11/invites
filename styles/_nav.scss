@@ -1,0 +1,6 @@
+
+// .glass sets position/overflow, so we raise specificity with nav.glass
+nav.glass{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100% - 16px);z-index:50;display:flex;gap:2px;padding:6px 10px;border-radius:99px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;white-space:nowrap}
+nav.glass::-webkit-scrollbar{display:none}
+nav.glass a{flex:none;color:var(--mar);text-decoration:none;font-size:.82rem;padding:4px 10px;border-radius:99px;position:relative;z-index:1}
+nav.glass a:hover{background:rgba(184,137,43,.18)}

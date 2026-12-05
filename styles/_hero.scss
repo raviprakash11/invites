@@ -1,0 +1,14 @@
+
+#hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding-top:110px;background:linear-gradient(#f5e6c0,var(--iv) 70%)}
+#fw{position:absolute;inset:0;width:100%;height:100%}
+.toran{position:absolute;top:0;left:0;right:0;height:78px;background:radial-gradient(circle at 50% 0,#f29a1f 0 12px,transparent 13px) 0 0/34px 34px repeat-x,radial-gradient(circle at 50% 0,#d9560b 0 9px,transparent 10px) 17px 22px/34px 34px repeat-x;filter:drop-shadow(0 3px 2px #0003);pointer-events:none}
+.toran::before{content:"";position:absolute;inset:0;background:linear-gradient(#0000 55%,#0000),repeating-linear-gradient(90deg,transparent 0 33px,#2f7d32 33px 34px);height:3px;top:0}
+.hero-in{position:relative;z-index:2;pointer-events:none;width:100%}
+.shubh{font:600 clamp(1.2rem,4vw,1.8rem) var(--serif);color:var(--gold);letter-spacing:.3em}
+.names{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 .3em;font-family:var(--serif);font-weight:700;font-size:clamp(3rem,13vw,7.5rem);line-height:1.05;margin:.15em 0}
+.names i{font-size:.6em}
+.when{font:500 clamp(1rem,3.5vw,1.35rem) var(--sans);color:var(--mar);letter-spacing:.12em}
+.tap{font:italic 1rem var(--serif);color:var(--gold);margin-top:1.5rem}
+.ele{position:absolute;bottom:4%;font-size:clamp(3rem,10vw,6rem);z-index:1;animation:walk 26s linear infinite alternate;filter:drop-shadow(0 6px 4px #0003)}
+.e1{left:0}.e2{right:0;animation-direction:alternate-reverse;transform:scaleX(-1)}
+@keyframes walk{from{translate:0 0}to{translate:min(18vw,160px) 0}}

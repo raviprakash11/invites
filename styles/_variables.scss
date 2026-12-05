@@ -1,0 +1,6 @@
+// Design tokens (SCSS) -> also exposed as CSS custom properties
+$iv:#FBF6EA;$iv2:#F3E9D2;$mar:#5E0F1F;$mar2:#8A1C32;$gold:#B8892B;$gl:#E8C874;$ink:#3A2A22;
+$serif:'Cormorant Garamond',Georgia,serif;$sans:'Jost',system-ui,sans-serif;
+$foil:linear-gradient(100deg,#8c6414,#e8c874 30%,#fff2c2 50%,#c9982f 70%,#8c6414);
+$bp-sm:560px;$bp-md:820px;
+:root{color-scheme:light;--iv:#{$iv};--iv2:#{$iv2};--mar:#{$mar};--mar2:#{$mar2};--gold:#{$gold};--gl:#{$gl};--ink:#{$ink};--serif:#{$serif};--sans:#{$sans};--foil:#{$foil}}

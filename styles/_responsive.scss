@@ -1,0 +1,39 @@
+@use 'mixins' as *;
+html{-webkit-tap-highlight-color:transparent}
+section,#sw{overflow-x:clip} // stops side-cards / lanterns from causing sideways scroll on phones
+
+@include touch{
+  .glass::after{display:none}                 // pointer-shine is mouse-only
+  .glass{-webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%)}
+}
+@include sm{
+  nav.glass{top:calc(6px + env(safe-area-inset-top,0px));padding:4px 6px}
+  nav.glass a{font-size:.78rem;padding:4px 8px}
+  #hero{padding-top:96px}
+  .hero-in{padding:0 8px}
+  .names{font-size:clamp(2.6rem,15vw,4.2rem)}
+  .shubh{letter-spacing:.18em}
+  .when{letter-spacing:.06em}
+  .ele{font-size:2.6rem;bottom:2%}
+  .toran{filter:none}
+  .foil{animation:none}                       // background-clip animation is heavy on phones
+  #seal{width:96px;height:96px;margin:-48px 0 0 -48px;font-size:1.3rem}
+  .door{border-width:4px}
+  #sw{height:190vh}
+  #sticky{top:9vh;padding:0 8px}
+  .pin{padding:22px 14px;font-size:1rem}
+  .ph{width:160px;height:200px}
+  .pc{padding:22px 16px}
+  .fr{aspect-ratio:16/10}
+  #sl{height:390px}
+  .fc{padding:22px 16px}
+  .cd{gap:6px}
+  .vn{padding:20px 14px}
+  #map{min-height:220px;aspect-ratio:4/3}
+  #lb button{padding:18px}
+  .fam .glass{padding:20px}
+  .glass{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+}
+@media(max-width:560px){section{padding:68px 16px}.st{grid-template-columns:1fr;gap:12px;padding-left:26px}.tl::before{left:6px}.st::after{left:6px;top:14px}.st:nth-child(even) .fr{order:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}#sw{height:auto}#sticky{position:static}#parch{max-height:none!important}.petal{display:none}.tile{transform:rotateY(180deg)}}
+

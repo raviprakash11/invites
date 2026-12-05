@@ -1,0 +1,15 @@
+
+
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--iv);color:var(--ink);font:400 1rem/1.7 var(--sans);overflow-x:hidden;background-image:radial-gradient(circle at 50% 0,#fff8e6,transparent 60%)}
+h1,h2,h3{font-family:var(--serif);color:var(--mar);margin:0;font-weight:600;line-height:1.1}
+h2{font-size:clamp(2rem,6vw,3.2rem);text-align:center;margin-bottom:.4em}
+section{padding:84px 20px;position:relative}
+.wrap{max-width:1000px;margin:auto}
+.sub{text-align:center;color:var(--gold);font-family:var(--serif);font-style:italic;font-size:1.2rem;margin:0 0 2rem}
+.foil{background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 6s linear infinite}
+@keyframes shim{to{background-position:-200% 0}}
+.glass{position:relative;background:rgba(255,252,242,.55);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid rgba(255,255,255,.8);border-radius:22px;box-shadow:0 10px 36px rgba(94,15,31,.12),inset 0 1px 0 #fff,0 0 0 1px rgba(184,137,43,.25);overflow:hidden}
+.glass::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(240px circle at var(--x,50%) var(--y,0%),rgba(255,255,255,.7),transparent 60%);opacity:.7}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.rv.on{opacity:1;transform:none}

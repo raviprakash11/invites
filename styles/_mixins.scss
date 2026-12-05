@@ -1,0 +1,4 @@
+@use 'variables' as *;
+@mixin sm{@media (max-width:#{$bp-sm}){@content}}
+@mixin md{@media (max-width:#{$bp-md}){@content}}
+@mixin touch{@media (hover:none){@content}}

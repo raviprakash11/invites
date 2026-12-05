@@ -1,0 +1,4 @@
+.music{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);cursor:pointer;color:var(--mar);font-size:1.2rem;background:rgba(255,252,242,.7);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.music.on{animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.ph,.fr,.gt{background-size:cover;background-position:center}
+#lbi img,#lbi video{max-width:100%;max-height:80vh;border-radius:14px}
