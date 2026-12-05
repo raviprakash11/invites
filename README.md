@@ -1,4 +1,4 @@
-# Aanya & Vihaan · Wedding Invitation (Next.js + TypeScript)
+# · Wedding Invitation (Next.js + TypeScript)
 
 ## Run
 ```
